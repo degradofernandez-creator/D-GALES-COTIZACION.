@@ -1,0 +1,164 @@
+<style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    .navbar {
+  background-color: #002244;
+  color: white;
+  padding: 25px 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-radius: 6px;
+  position: relative; /* clave para centrar absoluto */
+}
+
+/* Logo izquierda */
+.logo {
+  height: 40px;
+}
+
+/* Logo derecha */
+.logo-dgales {
+  height: 55px;
+  border-radius: 50%;
+  transition: transform 0.4s ease-in-out;
+}
+.logo-dgales:hover {
+  transform: scale(1.2);
+}
+
+/* Botón centrado */
+.nav-button {
+   position: absolute;
+  top: 20%;              
+  left: 50%;             
+  transform: translate(-50%, -50%); 
+  
+}
+
+.nav-button button {
+  font-size: 20px;
+  height: 80px;
+  width: 120px;
+  position: absolute;
+  background-color: #07809e;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 22px;
+  cursor: pointer;
+   transition: background-color 1s ease, color 1s ease, transform 1s ease-in-out;
+}
+
+.nav-button button:hover {
+  transform: scale(1.2);
+  background-color: #ffffff;
+  color: #000000;
+}
+
+
+    html, body {
+      font-family: 'Georgia', serif;
+      background: #F5F5F5; /* crema */
+      color: #000000; /* marrón tostado */
+      height: 100%;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .slide {
+      position: absolute;
+      width: 100%;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 40px;
+      opacity: 0;
+      transform: translateX(100px);
+      pointer-events: none;
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+
+    .slide.active {
+      opacity: 1;
+      transform: translateX(0);
+      pointer-events: all;
+      z-index: 1;
+    }
+
+    h1 {
+      font-size: 2.8em;
+      margin-bottom: 20px;
+      color: #000000; /* rojo quemado */
+    }
+
+    h2 {
+      font-size: 2em;
+      margin-bottom: 20px;
+      color: #029929;
+    }
+
+    p {
+      color: #000000;
+      font-size: 1.2em;
+      line-height: 1.6;
+    }
+
+    .paquetes {
+      text-align: left;
+      margin-top: 20px;
+    }
+
+    .paquete {
+      background: #000000;
+      padding: 15px;
+      margin: 10px 0;
+      border-left: 5px solid #029929;
+      border-radius: 5px;
+      color: #ffffff;
+    }
+
+    .btn-next {
+      position: absolute;
+      bottom: 30px;
+      right: 30px;
+      padding: 10px 20px;
+      background: #18beff; /* amarillo pan */
+      color: #000000;
+      font-weight: bold;
+      border: none;
+      cursor: pointer;
+      border-radius: 4px;
+      z-index: 10;
+       transition: background-color 1s ease, color 1s ease, transform 1s ease-in-out;
+    }
+
+    .btn-next:hover {
+      background: #000000;
+      color: #18beff;
+      transform: scale(1.1)
+    }
+    
+
+    /* Logo personalizado */
+    .logo-container {
+      position: absolute;
+      top: 20px;
+      left: 50px;
+      z-index: 30;
+
+    }
+
+    .logo-container img {
+      max-height: 200px;
+    }
+
+
+ 
+  </style>

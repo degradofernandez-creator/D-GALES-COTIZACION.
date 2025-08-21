@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+      <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>D°FDZ | Propuesta a D GALES</title>
+
+</head>
+<body>
+  <!-- Navbar Cotizador D GALES -->
+<div class="navbar">
+  <!-- Logo principal -->
+  <img src="Logo BW.png" alt="D°FDZ" class="logo">
+
+  <!-- Botón Cotizar en el centro -->
+  <div class="nav-button">
+    <a href="cotizacion.html"><button><u>Cotizar</u></button></a>
+  </div>
+
+  <!-- Logo D GALES -->
+  <a href="https://www.facebook.com/DGaleSalon/" target="_blank">
+    <img src="logo d gales.jpg" alt="Logo D GALES" class="logo-dgales">
+  </a>
+</div>
+
+
+  <!-- Slides -->
+  <div class="slide active">
+    <div>
+      <h1>Tu Salon merece más</h1>
+      <p>Diseñamos páginas web resistentes pero irresistibles</p>
+      <p>Garantizamos tu desarrollo y crecimiento exponencial</p>
+    </div>
+  </div>
+
+  <div class="slide">
+    <div>
+      <h2>¿Qué incluye?</h2>
+      <p>- Una cotizacion personalizada dependiendo tu interes y prosupuesto</p>
+    </div>
+  </div>
+
+  <div class="slide">
+    <div>
+      <h2>Paquetes hechos a tu medida</h2>
+      <div class="paquetes">
+        <div class="paquete">
+          <strong>Base – $6,000</strong>
+        </div>
+        <div class="paquete">
+          <strong>Elevado – $9,500</strong>
+        </div>
+        <div class="paquete">
+          <strong>Grado – $12,000</strong>
+        </div>
+      </div>
+      <a href="Paquetes.pdf" target="_blank" style="text-decoration: none; color: inherit; display: inline-block;">
+            <p style="font-size: 18px; margin: 0 0 10px;"><u>Consultar paquetes</u></p>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/8/87/PDF_file_icon.svg" alt="PDF" style="width: 50px; height: 60px;">
+            <p style="margin: 10px 0 0;">Paquetes.pdf</p>
+          </a>
+    </div>
+  </div>
+
+  <div class="slide">
+    <div>
+      <h1>¿Le damos forma a D GALES era digital?</h1>
+      <p>Una web bien hecha hará que tu negocio no solo se sienta, genere y se posicione.</p>
+    </div>
+  </div>
+
+
+  <!-- Botón -->
+  <button class="btn-next" onclick="nextSlide()">Siguiente</button>
+
+  <script>
+    let currentSlide = 0;
+    const slides = document.querySelectorAll('.slide');
+
+    function nextSlide() {
+      slides[currentSlide].classList.remove('active');
+      currentSlide = (currentSlide + 1) % slides.length;
+      slides[currentSlide].classList.add('active');
+    }
+  </script>
+
+</body>
+</html>
